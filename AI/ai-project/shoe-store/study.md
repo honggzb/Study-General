@@ -1,3 +1,11 @@
+- [Project](#project)
+- [setup](#setup)
+  - [wix](#wix)
+  - [setup AI flow and roles](#setup-ai-flow-and-roles)
+  - [opertions](#opertions)
+
+-------------------------------------
+
 ## Project
 
 - ⚙️ Tech Stack
