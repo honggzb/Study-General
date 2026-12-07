@@ -7,7 +7,7 @@
 |[awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills)|
 |[Copilot 官方 Skills](https://github.com/github/awesome-copilot/tree/main/skills)|
 
-|||
+|其他skills||
 |---|---|
 |[codegraph](https://colbymchenry.github.io/codegraph/)|codegraph|
 |[Obsidian Memory Workflow](https://github.com/yangyangleo-ai/obsidian-memory-workflow)|Obsidian × AI 长期记忆工作流|
@@ -57,11 +57,26 @@ flowchart LR
 
 - https://www.uwarp.design/blog/img2threejs-image-to-procedural-threejs-guide
   - https://github.com/img2threejs/img2threejs
+- AI related
+    - [AI Engineering Full Course | 8+ Hours | LLMs, RAG, LangChain, LangGraph, AI Agents](https://www.youtube.com/watch?v=WIW5hN-hApQ)
+    - [How Senior Engineers Build With AI (Full Intercom Clone)](https://www.youtube.com/watch?v=H84vfy96m_k)
+    - [【全748集】YouTube最全最細的AI Agent全套教程，一個小時快速入門Agent開發，學完即可就業！看完這一套Agent教程就夠了](https://www.youtube.com/watch?v=tNUIBZBnVa0)
+- JAVA related
+    - [Java Spring Boot 教學手冊：Spring Boot 網站應用，快速入門](https://www.youtube.com/watch?v=Fup3v8kdADc)
+    - [Complete Java Development: Spring Boot, Microservices, Spring AI](https://www.youtube.com/watch?v=q6z_UCBM5Ek)
+- API with swagger and spring boot
+  - [Swagger UI in Spring Boot | Full Tutorial](https://www.youtube.com/watch?v=cMJNxKJ5zjc)    
+  - [Swagger UI in Spring Boot | Full Tutorial](https://www.youtube.com/watch?v=cMJNxKJ5zjc)
+  - [Swagger Integration with Spring Boot | OpenAPI 3 Tutorial | Complete Guide + Real Project (2026)](https://www.youtube.com/watch?v=hwmWaMwynWk) 
+- System Design
+  - [Frontend System Design Explained w/ Senior Engineer (Microfrontends, Monorepo, MCP UI, Reactjs)](https://www.youtube.com/watch?v=KuClyhvSzXk)
 
 
 ## lessons
 
 - https://github.com/mlabonne/llm-course
+- https://www.youtube.com/@TechWithMala
+- https://www.youtube.com/@javascriptmastery
 
 ## others
 
