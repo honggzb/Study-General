@@ -43,6 +43,7 @@ flowchart LR
     linkStyle 1 stroke:#64748B,stroke-width:2px,color:#475569
 ```
 
+- [《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码](https://github.com/bojieli/ai-agent-book)
 - [2026年真正能让你coding效率起飞的12个Claude-Code-Codex高星GitHub仓库](https://juejin.cn/post/7653601975863050294)
 - https://github.com/rohitg00/awesome-claude-code-toolkit#skills
 - vercel-react-best-practices
