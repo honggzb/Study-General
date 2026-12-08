@@ -10,7 +10,7 @@
 
 |其他skills||
 |---|---|
-|[ClaudeKit - Agent Skills](https://github.com/mrgoonie/claudekit-skills)|specialized workflows that empower Claude to perform complex, multi-step tasks with precision and reliability|
+|[ClaudeKit - Agent Skills](https://github.com/mrgoonie/claudekit-skills)|Web Development- specialized workflows that empower Claude to perform complex, multi-step tasks with precision and reliability|
 |[codegraph](https://colbymchenry.github.io/codegraph/)|codegraph|
 |[Obsidian Memory Workflow](https://github.com/yangyangleo-ai/obsidian-memory-workflow)|Obsidian × AI 长期记忆工作流|
 |[claude code八荣八耻](https://juejin.cn/post/7652160519214727195)|写AI代码总翻车？3份配置直接抄|
