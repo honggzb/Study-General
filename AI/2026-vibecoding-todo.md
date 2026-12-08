@@ -74,13 +74,13 @@ flowchart LR
 - System Design
   - [Frontend System Design Explained w/ Senior Engineer (Microfrontends, Monorepo, MCP UI, Reactjs)](https://www.youtube.com/watch?v=KuClyhvSzXk)
 
-
 ## lessons
 
 - https://github.com/mlabonne/llm-course
 - https://www.youtube.com/@TechWithMala
 - https://www.youtube.com/@javascriptmastery
 
-## others
+## others(tools)
 
 - https://interviewstack.io/
+- https://arena.ai/   --> create web tools(Front end)
