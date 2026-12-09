@@ -10,6 +10,7 @@
 
 |其他skills||
 |---|---|
+|[animate-ui](https://animate-ui.com/)|animates the primitives your components, for Radix UI, Base UI and React Aria bases of shadcn/ui, built with Motion|
 |[ClaudeKit - Agent Skills](https://github.com/mrgoonie/claudekit-skills)|Web Development- specialized workflows that empower Claude to perform complex, multi-step tasks with precision and reliability|
 |[codegraph](https://colbymchenry.github.io/codegraph/)|codegraph|
 |[Obsidian Memory Workflow](https://github.com/yangyangleo-ai/obsidian-memory-workflow)|Obsidian × AI 长期记忆工作流|
