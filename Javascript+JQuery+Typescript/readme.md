@@ -1,4 +1,8 @@
-### 在vscode上直接运行typescript
+## todo-2026
+
+- [33 Concepts Every JavaScript Developer Should Know](https://github.com/leonardomso/33-js-concepts)
+  
+## 在vscode上直接运行typescript
 
 1. 全局上安装ts-node包 `npm install ts-node -g`, 或`npm install -D tslib @types/node`
 	- [ts-node官网](https://www.npmjs.com/package/ts-node#installation) 
