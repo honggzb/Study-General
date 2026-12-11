@@ -59,6 +59,7 @@ flowchart LR
 
 ## Todo list
 
+- [33 Concepts Every JavaScript Developer Should Know](https://github.com/leonardomso/33-js-concepts)
 - https://www.uwarp.design/blog/img2threejs-image-to-procedural-threejs-guide
   - https://github.com/img2threejs/img2threejs
 - AI related
