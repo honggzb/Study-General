@@ -1,1 +1,0 @@
-Autowire field, constructor, Setter 
