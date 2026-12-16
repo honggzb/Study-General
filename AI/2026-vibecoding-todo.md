@@ -81,6 +81,7 @@ flowchart LR
 - https://github.com/mlabonne/llm-course
 - https://www.youtube.com/@TechWithMala
 - https://www.youtube.com/@javascriptmastery
+- [AI deeplearning Courses](https://www.deeplearning.ai/courses?levels=Intermediate)
 
 ## others(tools)
 
