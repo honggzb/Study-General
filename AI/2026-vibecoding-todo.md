@@ -66,6 +66,7 @@ flowchart LR
     - [AI Engineering Full Course | 8+ Hours | LLMs, RAG, LangChain, LangGraph, AI Agents](https://www.youtube.com/watch?v=WIW5hN-hApQ)
     - [How Senior Engineers Build With AI (Full Intercom Clone)](https://www.youtube.com/watch?v=H84vfy96m_k)
     - [【全748集】YouTube最全最細的AI Agent全套教程，一個小時快速入門Agent開發，學完即可就業！看完這一套Agent教程就夠了](https://www.youtube.com/watch?v=tNUIBZBnVa0)
+    - []()
 - JAVA related
     - [Java Spring Boot 教學手冊：Spring Boot 網站應用，快速入門](https://www.youtube.com/watch?v=Fup3v8kdADc)
     - [Complete Java Development: Spring Boot, Microservices, Spring AI](https://www.youtube.com/watch?v=q6z_UCBM5Ek)
@@ -75,6 +76,9 @@ flowchart LR
   - [Swagger Integration with Spring Boot | OpenAPI 3 Tutorial | Complete Guide + Real Project (2026)](https://www.youtube.com/watch?v=hwmWaMwynWk) 
 - System Design
   - [Frontend System Design Explained w/ Senior Engineer (Microfrontends, Monorepo, MCP UI, Reactjs)](https://www.youtube.com/watch?v=KuClyhvSzXk)
+  - [System Design Full Course (+ AI Systems)](https://www.youtube.com/watch?v=-oqOdm7qook)
+- qita
+    - [Mastering NX Angular Monorepo: Simplify Development and Boost Productivity](https://www.youtube.com/watch?v=m1NTKbHwNJk) 
 
 ## lessons
 
