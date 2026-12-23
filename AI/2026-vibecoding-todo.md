@@ -18,6 +18,8 @@
 |[受Karpathy启发的Claude Code指南=andrej-karpathy-skills](https://github.com/multica-ai/s/blob/main/README.zh.md)|用于运行和管理编码智能体,支持可复用的技能|
 |[GitNexus](https://github.com/abhigyanpatwari/GitNexus)|client-side knowledge graph creator,|
 |[humanlayer](https://github.com/humanlayer/skills/)|把常用的做事方法，整理成可反复调用的技能<br>rpi-> `Researches a change`<br>show-me-> `Explains the current topic with concise diagrams, code-shape sketches, and focused HTML artifacts.`|
+|[Dr JSkill](https://github.com/jdubois/dr-jskill)|creating Spring Boot applications following Julien Dubois' best practices<br>Spring Boot 4.x projects with Java 25, PostgreSQL, Docker support, <br>and your choice of front-end framework (Vue.js, React, Angular, or Vanilla JS)|
+|[antigravity-awesome-skills](https://github.com/benjaminasterA/antigravity-awesome-skills)|Development, Data % AI, Architecture|
 
 **codegraph**
 
