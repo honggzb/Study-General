@@ -3,7 +3,7 @@
 - Lombok能以简单的注解形式来简化java代码，提高开发人员的开发效率
 - Lombok能通过注解的方式，在编译时自动为属性生成构造器、getter/setter、equals、hashcode、toString方法
 
-||#|
+|||
 |---|---|
 |`@Data`|会为类的所有属性自动生成setter/getter、equals、canEqual、hashCode、toString方法，如为final属性，则不会为该属性生成setter方法|
 |`@Getter`,`@Setter`|为相应的属性自动生成Getter/Setter方法|
