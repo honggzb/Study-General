@@ -6,6 +6,7 @@
 |[企业级 Skills](https://github.com/mrgoonie/claudekit-skills)|
 |[awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills)|
 |[Copilot 官方 Skills](https://github.com/github/awesome-copilot/tree/main/skills)|
+|[Trending GitHub repos of 2026](https://moststarred.com/trending/year)||
 
 
 |其他skills||
