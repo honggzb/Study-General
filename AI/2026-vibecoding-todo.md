@@ -13,6 +13,7 @@
 |---|---|
 |[animate-ui](https://animate-ui.com/)|animates the primitives your components, for Radix UI, Base UI and React Aria bases of shadcn/ui, built with Motion|
 |[ClaudeKit - Agent Skills](https://github.com/mrgoonie/claudekit-skills)|Web Development- specialized workflows that empower Claude to perform complex, multi-step tasks with precision and reliability|
+|[ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)||
 |[codegraph](https://colbymchenry.github.io/codegraph/)|codegraph|
 |[Obsidian Memory Workflow](https://github.com/yangyangleo-ai/obsidian-memory-workflow)|Obsidian × AI 长期记忆工作流|
 |[claude code八荣八耻](https://juejin.cn/post/7652160519214727195)|写AI代码总翻车？3份配置直接抄|
@@ -23,6 +24,7 @@
 |[antigravity-awesome-skills](https://github.com/benjaminasterA/antigravity-awesome-skills)|Development, Data % AI, Architecture|
 |[mattpocock/skills](https://github.com/mattpocock/skills)|Skills for Real Engineers, such as 'grill-me', 'skill'|
 |[obra/superpowers](https://github.com/obra/superpowers)|framework & software development methodology|
+|[awesome lists](https://github.com/sindresorhus/awesome)|Awesome lists about all kinds of interesting topics|
 
 **codegraph**
 
